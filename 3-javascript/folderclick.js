@@ -46,10 +46,10 @@ document.addEventListener("DOMContentLoaded", function() {
                                                                         <table class="tablestyle">
                                                                             <tr>
                                                                                 <th class="tablesize">
-                                                                                    <a href="https://github.com/RubenBMartins/Portfolio"><img id="githubLink" src="../1-visual_ressources/icons/contactIcon2.svg" alt="Access Github Repository"></a>
+                                                                                    <a href="https://github.com/RubenBMartins/Portfolio"><img id="githubLink" src="../1-visual_resources/icons/contactIcon2.svg" alt="Access Github Repository"></a>
                                                                                 </th>
                                                                                 <th class="tablesize">
-                                                                                    <img class="exitButton" src="../1-visual_ressources/icons/xIcon.svg" alt="Click to close project window">
+                                                                                    <img class="exitButton" src="../1-visual_resources/icons/xIcon.svg" alt="Click to close project window">
                                                                                 </th>
                                                                             </tr>
                                                                             <tr>
@@ -65,7 +65,25 @@ document.addEventListener("DOMContentLoaded", function() {
                         break;
                     case "P2":
                         document.getElementById("projname").innerHTML = "<h1>Robotic Arm</h1>";
-                        document.getElementById("projdesc").innerHTML = `<p><b>This project consists of writing a program to control a robotic arm, via Arduino, with a digital interface built in Java!</b></p>
+                        document.getElementById("projdesc").innerHTML = `<table class="tablestyle">
+                                                                            <tr>
+                                                                                <th class="tablesizecandela">
+                                                                                    <img src="../1-visual_resources/project_images/Robot1.png" alt="Arduino board">
+                                                                                </th>
+                                                                                <th class="tablesizecandela">
+                                                                                    <img src="../1-visual_resources/project_images/Robot2.png" alt="Arduino board with batteries">
+                                                                                </th>
+                                                                            </tr>
+                                                                            <tr>
+                                                                                <th class="tablesizecandela">
+                                                                                    The arduino board
+                                                                                </th>
+                                                                                <th class="tablesizecandela">
+                                                                                    Batteries to make it portable
+                                                                                </th>
+                                                                            </tr>
+                                                                        </table>
+                                                                        <p><b>This project consists of writing a program to control a robotic arm, via Arduino, with a digital interface built in Java!</b></p>
                                                                         <p>The intent of this project was to help people with motor disabilities to control a robotic hand with a digital interface on mobile to be able to play chess.</p>
                                                                         <h2>Programming the Arduino board</h2>
                                                                         <h3>Motor functions</h3>
@@ -82,7 +100,7 @@ document.addEventListener("DOMContentLoaded", function() {
                                                                         <table class="tablestyle">
                                                                             <tr>
                                                                                 <th class="tablesize">
-                                                                                    <img class="exitButton" src="../1-visual_ressources/icons/xIcon.svg" alt="Click to close project window">
+                                                                                    <img class="exitButton" src="../1-visual_resources/icons/xIcon.svg" alt="Click to close project window">
                                                                                 </th>
                                                                             </tr>
                                                                             <tr>
@@ -107,7 +125,7 @@ document.addEventListener("DOMContentLoaded", function() {
                                                                         <table class="tablestyle">
                                                                             <tr>
                                                                                 <th class="tablesize">
-                                                                                    <img class="exitButton" src="../1-visual_ressources/icons/xIcon.svg" alt="Click to close project window">
+                                                                                    <img class="exitButton" src="../1-visual_resources/icons/xIcon.svg" alt="Click to close project window">
                                                                                 </th>
                                                                             </tr>
                                                                             <tr>
@@ -124,10 +142,10 @@ document.addEventListener("DOMContentLoaded", function() {
                                                                         <table class="tablestyle">
                                                                             <tr>
                                                                                 <th class="tablesizecandela">
-                                                                                    <img src="../1-visual_ressources/project_images/candela1.jpg" alt="Machine Candela 1">
+                                                                                    <img src="../1-visual_resources/project_images/candela1.jpg" alt="Machine Candela 1">
                                                                                 </th>
                                                                                 <th class="tablesizecandela">
-                                                                                    <img src="../1-visual_ressources/project_images/candela2.jpg" alt="Machine Candela 2">
+                                                                                    <img src="../1-visual_resources/project_images/candela2.jpg" alt="Machine Candela 2">
                                                                                 </th>
                                                                             </tr>
                                                                             <tr>
@@ -157,16 +175,16 @@ document.addEventListener("DOMContentLoaded", function() {
                                                                         <table class="tablestyle">
                                                                             <tr>
                                                                                 <th class="tablesize">
-                                                                                    <a href="candela/candela.html"><img class="next" src="../1-visual_ressources/icons/continueIcon.svg" alt="Click to access detailed page"></a>
+                                                                                    <a href="candela/candela.html"><img class="next" src="../1-visual_resources/icons/continueIcon.svg" alt="Click to access detailed page"></a>
                                                                                 </th>
                                                                                 <th class="tablesize">
-                                                                                    <a href="../documents/candela-document.pdf"><img class="pdf" src="../1-visual_ressources/icons/pdfIcon.svg" alt="Click to view pdf"></a>
+                                                                                    <a href="../documents/candela-document.pdf"><img class="pdf" src="../1-visual_resources/icons/pdfIcon.svg" alt="Click to view pdf"></a>
                                                                                 </th>
                                                                                 <th class="tablesize">
-                                                                                    <a href="https://docs.google.com/presentation/d/1nWO6oQ89PrLvnzdyh2xenSsWTIfK-lB4FbLpewZTwEo/edit?usp=sharing"><img class="ppt" src="../1-visual_ressources/icons/pptIcon.svg" alt="Click to view slide presentation"></a>
+                                                                                    <a href="https://docs.google.com/presentation/d/1nWO6oQ89PrLvnzdyh2xenSsWTIfK-lB4FbLpewZTwEo/edit?usp=sharing"><img class="ppt" src="../1-visual_resources/icons/pptIcon.svg" alt="Click to view slide presentation"></a>
                                                                                 </th>
                                                                                 <th class="tablesize">
-                                                                                    <img class="exitButton" src="../1-visual_ressources/icons/xIcon.svg" alt="Click to close project window">
+                                                                                    <img class="exitButton" src="../1-visual_resources/icons/xIcon.svg" alt="Click to close project window">
                                                                                 </th>
                                                                             </tr>
                                                                             <tr>
@@ -200,10 +218,10 @@ document.addEventListener("DOMContentLoaded", function() {
                                                                         <table class="tablestyle">
                                                                             <tr>
                                                                                 <th class="tablesize">
-                                                                                    <a href="https://github.com/RubenBMartins/Melody"><img id="githubLink" src="../1-visual_ressources/icons/contactIcon2.svg" alt="Access Github Repository"></a>
+                                                                                    <a href="https://github.com/RubenBMartins/Melody"><img id="githubLink" src="../1-visual_resources/icons/contactIcon2.svg" alt="Access Github Repository"></a>
                                                                                 </th>
                                                                                 <th class="tablesize">
-                                                                                    <img class="exitButton" src="../1-visual_ressources/icons/xIcon.svg" alt="Click to close project window">
+                                                                                    <img class="exitButton" src="../1-visual_resources/icons/xIcon.svg" alt="Click to close project window">
                                                                                 </th>
                                                                             </tr>
                                                                             <tr>
@@ -239,7 +257,7 @@ document.addEventListener("DOMContentLoaded", function() {
                                                                         <table class="tablestyle">
                                                                             <tr>
                                                                                 <th class="tablesize">
-                                                                                    <img class="exitButton" src="../1-visual_ressources/icons/xIcon.svg" alt="Click to close project window">
+                                                                                    <img class="exitButton" src="../1-visual_resources/icons/xIcon.svg" alt="Click to close project window">
                                                                                 </th>
                                                                             </tr>
                                                                             <tr>
@@ -256,7 +274,7 @@ document.addEventListener("DOMContentLoaded", function() {
                                                                         <table class="tablestyle">
                                                                             <tr>
                                                                                 <th class="tablesizecandela">
-                                                                                    <img src="../1-visual_ressources/project_images/HappyHourPreview.png" alt="Preview of Happy Hour">
+                                                                                    <img src="../1-visual_resources/project_images/HappyHourPreview.png" alt="Preview of Happy Hour">
                                                                                 </th>
                                                                             <tr>
                                                                                 <th class="tablesizecandela">
@@ -382,10 +400,10 @@ document.addEventListener("DOMContentLoaded", function() {
                                                                         <table class="tablestyle">
                                                                             <tr>
                                                                                 <th class="tablesize">
-                                                                                    <a href="https://github.com/RubenBMartins/2DGame-HappyHour"><img id="githubLink" src="../1-visual_ressources/icons/contactIcon2.svg" alt="Access Github Repository"></a>
+                                                                                    <a href="https://github.com/RubenBMartins/2DGame-HappyHour"><img id="githubLink" src="../1-visual_resources/icons/contactIcon2.svg" alt="Access Github Repository"></a>
                                                                                 </th>
                                                                                 <th class="tablesize">
-                                                                                    <img class="exitButton" src="../1-visual_ressources/icons/xIcon.svg" alt="Click to close project window">
+                                                                                    <img class="exitButton" src="../1-visual_resources/icons/xIcon.svg" alt="Click to close project window">
                                                                                 </th>
                                                                             </tr>
                                                                             <tr>
