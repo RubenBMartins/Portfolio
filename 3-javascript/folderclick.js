@@ -65,7 +65,8 @@ document.addEventListener("DOMContentLoaded", function() {
                         break;
                     case "P2":
                         document.getElementById("projname").innerHTML = "<h1>Robotic Arm</h1>";
-                        document.getElementById("projdesc").innerHTML = `<table class="tablestyle">
+                        document.getElementById("projdesc").innerHTML = `<p><b>This project consists of writing a program to control a robotic arm, via Arduino, with a digital interface built in Java!</b></p>
+                                                                        <table class="tablestyle">
                                                                             <tr>
                                                                                 <th class="tablesizecandela">
                                                                                     <img src="../1-visual_resources/project_images/Robot1.png" alt="Arduino board">
@@ -82,8 +83,23 @@ document.addEventListener("DOMContentLoaded", function() {
                                                                                     Batteries to make it portable
                                                                                 </th>
                                                                             </tr>
+                                                                            <tr>
+                                                                                <th class="tablesizecandela">
+                                                                                    <img src="../1-visual_resources/project_images/Robot3.jpg" alt="The robotic arm holding a screwdriver">
+                                                                                </th>
+                                                                                <th class="tablesizecandela">
+                                                                                    <img src="../1-visual_resources/project_images/Robot4.jpg" alt="The robotic arm">
+                                                                                </th>
+                                                                            </tr>
+                                                                            <tr>
+                                                                                <th class="tablesizecandela">
+                                                                                    The robotic arm holding a screwdriver
+                                                                                </th>
+                                                                                <th class="tablesizecandela">
+                                                                                    The robotic arm
+                                                                                </th>
+                                                                            </tr>
                                                                         </table>
-                                                                        <p><b>This project consists of writing a program to control a robotic arm, via Arduino, with a digital interface built in Java!</b></p>
                                                                         <p>The intent of this project was to help people with motor disabilities to control a robotic hand with a digital interface on mobile to be able to play chess.</p>
                                                                         <h2>Programming the Arduino board</h2>
                                                                         <h3>Motor functions</h3>
