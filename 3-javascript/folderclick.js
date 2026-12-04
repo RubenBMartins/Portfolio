@@ -46,10 +46,10 @@ document.addEventListener("DOMContentLoaded", function() {
                                                                         <table class="tablestyle">
                                                                             <tr>
                                                                                 <th class="tablesize">
-                                                                                    <a href="https://github.com/RubenBMartins/Portfolio"><img id="githubLink" src="../1-visual_ressources/contactIcon2.svg" alt="Access Github Repository"></a>
+                                                                                    <a href="https://github.com/RubenBMartins/Portfolio"><img id="githubLink" src="../1-visual_ressources/icons/contactIcon2.svg" alt="Access Github Repository"></a>
                                                                                 </th>
                                                                                 <th class="tablesize">
-                                                                                    <img class="exitButton" src="../1-visual_ressources/xIcon.svg" alt="Click to close project window">
+                                                                                    <img class="exitButton" src="../1-visual_ressources/icons/xIcon.svg" alt="Click to close project window">
                                                                                 </th>
                                                                             </tr>
                                                                             <tr>
@@ -82,7 +82,7 @@ document.addEventListener("DOMContentLoaded", function() {
                                                                         <table class="tablestyle">
                                                                             <tr>
                                                                                 <th class="tablesize">
-                                                                                    <img class="exitButton" src="../1-visual_ressources/xIcon.svg" alt="Click to close project window">
+                                                                                    <img class="exitButton" src="../1-visual_ressources/icons/xIcon.svg" alt="Click to close project window">
                                                                                 </th>
                                                                             </tr>
                                                                             <tr>
@@ -107,7 +107,7 @@ document.addEventListener("DOMContentLoaded", function() {
                                                                         <table class="tablestyle">
                                                                             <tr>
                                                                                 <th class="tablesize">
-                                                                                    <img class="exitButton" src="../1-visual_ressources/xIcon.svg" alt="Click to close project window">
+                                                                                    <img class="exitButton" src="../1-visual_ressources/icons/xIcon.svg" alt="Click to close project window">
                                                                                 </th>
                                                                             </tr>
                                                                             <tr>
@@ -124,10 +124,10 @@ document.addEventListener("DOMContentLoaded", function() {
                                                                         <table class="tablestyle">
                                                                             <tr>
                                                                                 <th class="tablesizecandela">
-                                                                                    <img src="../1-visual_ressources/candela1.jpg" alt="Machine Candela 1">
+                                                                                    <img src="../1-visual_ressources/project_images/candela1.jpg" alt="Machine Candela 1">
                                                                                 </th>
                                                                                 <th class="tablesizecandela">
-                                                                                    <img src="../1-visual_ressources/candela2.jpg" alt="Machine Candela 2">
+                                                                                    <img src="../1-visual_ressources/project_images/candela2.jpg" alt="Machine Candela 2">
                                                                                 </th>
                                                                             </tr>
                                                                             <tr>
@@ -157,16 +157,16 @@ document.addEventListener("DOMContentLoaded", function() {
                                                                         <table class="tablestyle">
                                                                             <tr>
                                                                                 <th class="tablesize">
-                                                                                    <a href="candela/candela.html"><img class="next" src="../1-visual_ressources/continueIcon.svg" alt="Click to access detailed page"></a>
+                                                                                    <a href="candela/candela.html"><img class="next" src="../1-visual_ressources/icons/continueIcon.svg" alt="Click to access detailed page"></a>
                                                                                 </th>
                                                                                 <th class="tablesize">
-                                                                                    <a href="../documents/candela-document.pdf"><img class="pdf" src="../1-visual_ressources/pdfIcon.svg" alt="Click to view pdf"></a>
+                                                                                    <a href="../documents/candela-document.pdf"><img class="pdf" src="../1-visual_ressources/icons/pdfIcon.svg" alt="Click to view pdf"></a>
                                                                                 </th>
                                                                                 <th class="tablesize">
-                                                                                    <a href="https://docs.google.com/presentation/d/1nWO6oQ89PrLvnzdyh2xenSsWTIfK-lB4FbLpewZTwEo/edit?usp=sharing"><img class="ppt" src="../1-visual_ressources/pptIcon.svg" alt="Click to view slide presentation"></a>
+                                                                                    <a href="https://docs.google.com/presentation/d/1nWO6oQ89PrLvnzdyh2xenSsWTIfK-lB4FbLpewZTwEo/edit?usp=sharing"><img class="ppt" src="../1-visual_ressources/icons/pptIcon.svg" alt="Click to view slide presentation"></a>
                                                                                 </th>
                                                                                 <th class="tablesize">
-                                                                                    <img class="exitButton" src="../1-visual_ressources/xIcon.svg" alt="Click to close project window">
+                                                                                    <img class="exitButton" src="../1-visual_ressources/icons/xIcon.svg" alt="Click to close project window">
                                                                                 </th>
                                                                             </tr>
                                                                             <tr>
@@ -200,10 +200,10 @@ document.addEventListener("DOMContentLoaded", function() {
                                                                         <table class="tablestyle">
                                                                             <tr>
                                                                                 <th class="tablesize">
-                                                                                    <a href="https://github.com/RubenBMartins/Melody"><img id="githubLink" src="../1-visual_ressources/contactIcon2.svg" alt="Access Github Repository"></a>
+                                                                                    <a href="https://github.com/RubenBMartins/Melody"><img id="githubLink" src="../1-visual_ressources/icons/contactIcon2.svg" alt="Access Github Repository"></a>
                                                                                 </th>
                                                                                 <th class="tablesize">
-                                                                                    <img class="exitButton" src="../1-visual_ressources/xIcon.svg" alt="Click to close project window">
+                                                                                    <img class="exitButton" src="../1-visual_ressources/icons/xIcon.svg" alt="Click to close project window">
                                                                                 </th>
                                                                             </tr>
                                                                             <tr>
@@ -239,7 +239,7 @@ document.addEventListener("DOMContentLoaded", function() {
                                                                         <table class="tablestyle">
                                                                             <tr>
                                                                                 <th class="tablesize">
-                                                                                    <img class="exitButton" src="../1-visual_ressources/xIcon.svg" alt="Click to close project window">
+                                                                                    <img class="exitButton" src="../1-visual_ressources/icons/xIcon.svg" alt="Click to close project window">
                                                                                 </th>
                                                                             </tr>
                                                                             <tr>
@@ -256,7 +256,7 @@ document.addEventListener("DOMContentLoaded", function() {
                                                                         <table class="tablestyle">
                                                                             <tr>
                                                                                 <th class="tablesizecandela">
-                                                                                    <img src="../1-visual_ressources/HappyHourPreview.png" alt="Preview of Happy Hour">
+                                                                                    <img src="../1-visual_ressources/project_images/HappyHourPreview.png" alt="Preview of Happy Hour">
                                                                                 </th>
                                                                             <tr>
                                                                                 <th class="tablesizecandela">
@@ -304,7 +304,7 @@ document.addEventListener("DOMContentLoaded", function() {
                                                                         <p>To prepare a drink, you must:</p>
 
                                                                         <ul>
-                                                                            <li>Pick up the glass first (without a glass, the other items won’t work.)</li>
+                                                                            <li>Pick up the glass first (without a glass, the other items won't work.)</li>
                                                                             <li>Add the ingredients in the order listed in the recipe: alcohol, syrup, juice or soda, ice cubes, garnish.</li>
                                                                             <li>For a cocktail: use the spoon (stirred) or the shaker (shaken) depending on the cocktail.</li>
                                                                             <li>Click on the customer to serve them.</li>
@@ -382,10 +382,10 @@ document.addEventListener("DOMContentLoaded", function() {
                                                                         <table class="tablestyle">
                                                                             <tr>
                                                                                 <th class="tablesize">
-                                                                                    <a href="https://github.com/RubenBMartins/2DGame-HappyHour"><img id="githubLink" src="../1-visual_ressources/contactIcon2.svg" alt="Access Github Repository"></a>
+                                                                                    <a href="https://github.com/RubenBMartins/2DGame-HappyHour"><img id="githubLink" src="../1-visual_ressources/icons/contactIcon2.svg" alt="Access Github Repository"></a>
                                                                                 </th>
                                                                                 <th class="tablesize">
-                                                                                    <img class="exitButton" src="../1-visual_ressources/xIcon.svg" alt="Click to close project window">
+                                                                                    <img class="exitButton" src="../1-visual_ressources/icons/xIcon.svg" alt="Click to close project window">
                                                                                 </th>
                                                                             </tr>
                                                                             <tr>
