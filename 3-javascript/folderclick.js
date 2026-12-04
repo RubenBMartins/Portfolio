@@ -41,7 +41,9 @@ document.addEventListener("DOMContentLoaded", function() {
                                                                         <h3>Contact</h3>
                                                                         <p>If you wish to access my socials, you may do so on this page. You will also have the possibility of sending me an email via the website itself.</p>
                                                                         <h2>Artistic direction</h2>
-                                                                        <p>One of the key elements about this project was to give this portfolio an artistic direction. I've settled on the aesthetic you can see here, designed after the Windows 7 operating system, which proved to be very challenging, but also a very good learning experience</p>`;
+                                                                        <p>One of the key elements about this project was to give this portfolio an artistic direction. I've settled on the aesthetic you can see here, designed after the Windows 7 operating system, which proved to be very challenging, but also a very good learning experience</p>
+                                                                        <h2>Where is the project now?</h2>
+                                                                        <p>As you can see, it's fully up and running! Using Git Pages, I was able to make this website public, and keep it updated every time a change is brought to the repository.</p>`;
                         document.getElementById("projfoot").innerHTML = `
                                                                         <table class="tablestyle">
                                                                             <tr>
@@ -111,7 +113,9 @@ document.addEventListener("DOMContentLoaded", function() {
                                                                         <h3>Initial maintenance check</h3>
                                                                         <p>In the state it was given to us, some of the servomotors were mounted the wrong way around, which led the arm to have decreased mobility ranges, and a generally unpractical design. As such, we had to disassemble it, and reassemble it correctly</p>
                                                                         <h3>Periodical wearing maintenance</h3>
-                                                                        <p>The bolts would come loose and cause issues periodically, necessitating additional time to ensuring the bolts are tightened correctly</p>`;
+                                                                        <p>The bolts would come loose and cause issues periodically, necessitating additional time to ensuring the bolts are tightened correctly</p>
+                                                                        <h2>Where is the project now?</h2>
+                                                                        <p>Time constraints led to it never being completed, although it works! Using the interface, you were able to make it move each joint separately. The biggest part of the project was there, what was needed was extra work on the interface, as well as set functions in the Arduino code to give it specific motions.</p>`;
                         document.getElementById("projfoot").innerHTML = `
                                                                         <table class="tablestyle">
                                                                             <tr>
@@ -136,7 +140,9 @@ document.addEventListener("DOMContentLoaded", function() {
                                                                         <h2>Workshop</h2>
                                                                         <p>Following this process, we would then have to get the files of these pieces to multiple machines, and then be able to create these pieces. With these pieces, we could assemble the model, and ensure our decisions were correct</p>
                                                                         <h2>Commercial price quote</h2>
-                                                                        <p>The idea was for a motor to spin the wooden base of the mock-up to allow it to spin, and showcase the mechanic of the model. To do that, we had to make a commercial price quote, and order the motor.</p>`;
+                                                                        <p>The idea was for a motor to spin the wooden base of the mock-up to allow it to spin, and showcase the mechanic of the model. To do that, we had to make a commercial price quote, and order the motor.</p>
+                                                                        <h2>Where is the project now?</h2>
+                                                                        <p>Due to limited time, the project wasn't able to be completed, but still served great use for the future of the project, and acted as a solid basis for the next people who will be using it to continue. With the mock-up model mostly complete, the most of the project was already done.</p>`;
                         document.getElementById("projfoot").innerHTML = `
                                                                         <table class="tablestyle">
                                                                             <tr>
@@ -185,7 +191,9 @@ document.addEventListener("DOMContentLoaded", function() {
                                                                         <h3>3D modeling</h3>
                                                                         <p>I was put in charge of the 3D model of Candela 2, being very experiences with Solidworks. I was able to assemble the machine digitally, handle its constraints, and animate it to showcase how it works. Taking measures in the workshop was crutial to ensure the machine was accurate, with a certain leeway of precision.</p>
                                                                         <h3>Programming</h3>
-                                                                        <p>I was tasked to handle the programming of the <b>P</b>rogrammable <b>L</b>ogic <b>C</b>ontroller (PLC), so it could communicate with the <b>H</b>uman-<b>M</b>achine <b>I</b>nterface (HMI), and ensure that HMI input would actually update the state of the machine, so that it could be operated without needing to manually turn on switches in the electrical panel.</p>`;
+                                                                        <p>I was tasked to handle the programming of the <b>P</b>rogrammable <b>L</b>ogic <b>C</b>ontroller (PLC), so it could communicate with the <b>H</b>uman-<b>M</b>achine <b>I</b>nterface (HMI), and ensure that HMI input would actually update the state of the machine, so that it could be operated without needing to manually turn on switches in the electrical panel.</p>
+                                                                        <h2>Where is the project now?</h2>
+                                                                        <p>Very far into the development, with a couple issues, we were able to carry it out to a state of near completion. Only minor changes needed to be done, but it was entirely functional, and the machines could be directed from their respective HMIs.</p>`;
                         document.getElementById("projfoot").innerHTML = `
                                                                         <table class="tablestyle">
                                                                             <tr>
@@ -228,7 +236,9 @@ document.addEventListener("DOMContentLoaded", function() {
                                                                         <p>Initially, this project didn't have the bluetooth aspect in mind, as connecting a phone via USB is possible to access the files.</p>
                                                                         <p>However, Python cannot interpret other devices as local files, needing complex workarounds to make it work even remotely similarly.</p>
                                                                         <h2>Bluetooth</h2>
-                                                                        <p>Microsoft store has a free app available called Bluetooth Audio Receiver. From this app, I was able to gather that Bluetooth would work perfectly for this project. As such, after finishing the local file aspect of the app, the next plan is to find a way to add Bluetooth connectivity.</p>`;
+                                                                        <p>Microsoft store has a free app available called Bluetooth Audio Receiver. From this app, I was able to gather that Bluetooth would work perfectly for this project. As such, after finishing the local file aspect of the app, the next plan is to find a way to add Bluetooth connectivity.</p>
+                                                                        <h2>Where is the project now?</h2>
+                                                                        <p>Development on the app is slow, and somewhat inconsistant due to bigger projects taking the lead, but it is still being worked on! Currently, the plan is to make it able to play musics in a local folder contained in the project directory, reliably.</p>`;
                         document.getElementById("projfoot").innerHTML = `
                                                                         <table class="tablestyle">
                                                                             <tr>
@@ -267,7 +277,7 @@ document.addEventListener("DOMContentLoaded", function() {
                                                                             </li>
                                                                         </ul>
                                                                         <p>These ideas were brainstormed thanks to a discussion led with someone who works in a bakery. They were able to give us insight on what might be optimal, without being too convoluted.</p>
-                                                                        <p>This project is, currently, still in the making, no further information are currently available. Expect more information towards the project's end:</p>`
+                                                                        <p>This project is, currently, still in the making, no further information are currently available. Expect more information towards the project's end!</p>`
                         document.getElementById("projfoot").innerHTML = `
                                                                         <table class="tablestyle">
                                                                             <tr>
@@ -409,7 +419,8 @@ document.addEventListener("DOMContentLoaded", function() {
                                                                                 <td class="projectgridbox">Skip to the last 15 seconds</td>
                                                                             </tr>
                                                                         </table>
-
+                                                                        <h2>Where is the project now?</h2>
+                                                                        <p>With what is essentially our demo completed, we are expecting an eventual release on itch.io, or a way to download the executable directly! And, while I'm unsure of when, I have plans of trying to develop the game further eventually!</p>
                                                                         `;
                         document.getElementById("projfoot").innerHTML = `
                                                                         <table class="tablestyle">
