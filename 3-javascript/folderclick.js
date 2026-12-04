@@ -154,7 +154,7 @@ document.addEventListener("DOMContentLoaded", function() {
                         break;
                     case "P4":
                         document.getElementById("projname").innerHTML = "<h1>Candela Production Line</h1>";
-                        document.getElementById("projdesc").innerHTML = `
+                        document.getElementById("projdesc").innerHTML = `<p><b>This project consists of retrofitting a production line by Astriane, the Candela production line!</b></p>
                                                                         <table class="tablestyle">
                                                                             <tr>
                                                                                 <th class="tablesizecandela">
@@ -173,7 +173,6 @@ document.addEventListener("DOMContentLoaded", function() {
                                                                                 </th>
                                                                             </tr>
                                                                         </table>
-                                                                        <p><b>This project consists of retrofitting a production line by Astriane, the Candela production line!</b></p>
                                                                         <p>Programming, 3D modeling, workshop interventions, this project has it all.</p>
                                                                         <p>This production line is divided in two machines, both of which I've worked on to some extent, as it was a class project.</p>
                                                                         <h2>Candela 1</h2>
